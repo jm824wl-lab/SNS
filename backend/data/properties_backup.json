@@ -4294,8 +4294,8 @@
     "transaction_type": "売買",
     "property_type": "一棟収益",
     "status": "募集中",
-    "price_label": "60,000万円",
-    "price_yen": 600000000,
+    "price_label": "62,000万円",
+    "price_yen": 620000000,
     "address": "埼玉県所沢市美原町4丁目2974",
     "access": "西武新宿線「新所沢」駅 徒歩14分",
     "layout": null,
@@ -4312,7 +4312,7 @@
     "raw_text": "件名: 利回り12%超を含む収益一棟7件のご紹介\n差出人: kawamoto@tonton-inc.com\n\n【1】エバーグリーンコート美原\n所在地：埼玉県所沢市美原町4丁目2974\n価格：62,000万円⇒60,000万円\n交通：西武新宿線「新所沢」駅 徒歩14分\nRC造地上7階建・全26戸。満室想定利回り6.02%／現況利回り5.81%。\n",
     "gmail_message_id": "1a11fe8cc4b5d28c::0",
     "gmail_thread_id": "1a0f6bf4e04fd8d0",
-    "received_at": "2026-10-09T09:05:11",
+    "received_at": "2026-11-27T23:40:30",
     "created_at": "2026-10-02T23:26:14.261435"
   },
   {
@@ -18022,7 +18022,7 @@
     "transaction_type": "売買",
     "property_type": "マンション",
     "status": "募集中",
-    "price_label": "19,800万円",
+    "price_label": "19,800万円（18,000万円まで相談可）",
     "price_yen": 198000000,
     "address": null,
     "access": "都営三田線「西台」駅 徒歩10分",
@@ -18040,7 +18040,7 @@
     "raw_text": "差出人: t.yamaguchi@tonton-inc.com\n\n物件名：板橋区高島平1丁目 一棟マンション\n物件住所：東京都板橋区高島平1丁目\n交通：都営三田線「西台」駅 徒歩10分\n築年数：1983年8月（築43年）\n物件価格：19,800万円\n想定利回り：6.53％ 現況利回り：6.53％",
     "gmail_message_id": "1a1f92bc27623857::s2",
     "gmail_thread_id": null,
-    "received_at": "2026-11-20T13:35:39",
+    "received_at": "2026-11-28T08:30:44",
     "created_at": "2026-11-20T23:16:22.071026"
   },
   {
