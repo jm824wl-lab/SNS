@@ -23,6 +23,7 @@ const EMPTY: BuyerInput = {
     min_price_man: null,
     max_price_man: null,
     min_yield_pct: null,
+    min_age_years: null,
     max_age_years: null,
     structures: [],
     min_land_tsubo: null,
@@ -233,6 +234,10 @@ export default function BuyerForm() {
           </div>
 
           <div className="form-row">
+            <label>
+              築年数 下限(年)
+              {numberInput("min_age_years", "例: 19", "1")}
+            </label>
             <label>
               築年数 上限(年)
               {numberInput("max_age_years", "例: 30", "1")}

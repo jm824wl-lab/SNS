@@ -91,6 +91,7 @@ export interface BuyerCriteria {
   min_price_man: number | null;
   max_price_man: number | null;
   min_yield_pct: number | null;
+  min_age_years: number | null;
   max_age_years: number | null;
   structures: string[];
   min_land_tsubo: number | null;

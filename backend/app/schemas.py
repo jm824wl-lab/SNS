@@ -68,6 +68,7 @@ class BuyerCriteria(BaseModel):
     min_price_man: Optional[float] = None  # 価格下限(万円)
     max_price_man: Optional[float] = None  # 価格上限(万円)
     min_yield_pct: Optional[float] = None  # 表面利回り下限(%)
+    min_age_years: Optional[int] = None  # 築年数下限(耐用年数切れ狙い等)
     max_age_years: Optional[int] = None  # 築年数上限
     structures: list[str] = []  # 構造(normalize.STRUCTURE_CATEGORIES)
     min_land_tsubo: Optional[float] = None

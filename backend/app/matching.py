@@ -124,15 +124,21 @@ def evaluate(norm: dict, raw_text: str, criteria: dict) -> list[dict]:
         else:
             checks.append(_check("利回り", "ng", f"{y}%(希望: {min_yield}%以上)"))
 
-    max_age = c.get("max_age_years")
-    if max_age is not None and norm["category"] != "土地":
+    min_age, max_age = c.get("min_age_years"), c.get("max_age_years")
+    if (min_age is not None or max_age is not None) and norm["category"] != "土地":
         age = norm["age_years"]
-        if age is None:
-            checks.append(_check("築年数", "unknown", f"築年数が不明です(希望: 築{max_age}年以内)"))
-        elif age <= max_age:
-            checks.append(_check("築年数", "ok", f"築{age}年"))
+        if min_age is not None and max_age is not None:
+            want = f"築{min_age}〜{max_age}年"
+        elif min_age is not None:
+            want = f"築{min_age}年以上"
         else:
-            checks.append(_check("築年数", "ng", f"築{age}年(希望: 築{max_age}年以内)"))
+            want = f"築{max_age}年以内"
+        if age is None:
+            checks.append(_check("築年数", "unknown", f"築年数が不明です(希望: {want})"))
+        elif (min_age is not None and age < min_age) or (max_age is not None and age > max_age):
+            checks.append(_check("築年数", "ng", f"築{age}年(希望: {want})"))
+        else:
+            checks.append(_check("築年数", "ok", f"築{age}年"))
 
     structures = c.get("structures") or []
     if structures and norm["category"] != "土地":
