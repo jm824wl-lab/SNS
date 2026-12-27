@@ -27714,5 +27714,31 @@
     "gmail_thread_id": null,
     "received_at": "2026-12-26T23:30:00",
     "created_at": "2026-12-26T23:05:25.726011"
+  },
+  {
+    "title": "公園通り西地区第一種市街地再開発事業 権利住戸（32階部分）",
+    "transaction_type": "売買",
+    "property_type": null,
+    "status": "募集中",
+    "price_label": "21億円",
+    "price_yen": 2100000000,
+    "address": "東京都渋谷区神南一丁目及び宇田川町各地内",
+    "access": null,
+    "layout": null,
+    "area_sqm": null,
+    "built_year": null,
+    "agent_name": null,
+    "land_tsubo_label": null,
+    "building_tsubo_label": null,
+    "structure": null,
+    "units": null,
+    "yield_label": null,
+    "source_type": "gmail",
+    "source_filename": null,
+    "raw_text": "物件名：公園通り西地区第一種市街地再開発事業 権利住戸（32階部分）\n所在地：東京都渋谷区神南一丁目及び宇田川町各地内\n価格：21億円\n概要：専有面積200平米超（予定）・32階部分・平置駐車場専用使用権付／再開発事業完了後の住戸取得権利、地上34階・地下3階・高さ約140m、2032年度竣工予定（施行者：清水建設・東急不動産、設計：日建設計）",
+    "gmail_message_id": "1a2b4dc4bc2de94a",
+    "gmail_thread_id": null,
+    "received_at": "2026-12-27T23:30:00",
+    "created_at": "2026-12-27T23:05:06.643502"
   }
 ]
