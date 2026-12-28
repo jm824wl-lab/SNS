@@ -27740,5 +27740,31 @@
     "gmail_thread_id": null,
     "received_at": "2026-12-27T23:30:00",
     "created_at": "2026-12-27T23:05:06.643502"
+  },
+  {
+    "title": "栃木県日光市足尾町・鹿沼市上粕尾 太陽光用地",
+    "transaction_type": "売買",
+    "property_type": "土地",
+    "status": "募集中",
+    "price_label": "30億円（電気の権利付き）",
+    "price_yen": 3000000000,
+    "address": "栃木県日光市足尾町・鹿沼市上粕尾",
+    "access": null,
+    "layout": null,
+    "area_sqm": null,
+    "built_year": null,
+    "agent_name": null,
+    "land_tsubo_label": "約348,684坪（約115ha）",
+    "building_tsubo_label": null,
+    "structure": null,
+    "units": null,
+    "yield_label": null,
+    "source_type": "gmail",
+    "source_filename": null,
+    "raw_text": "物件名：栃木県日光市足尾町・鹿沼市上粕尾 太陽光用地\n所在地：栃木県日光市足尾町・鹿沼市上粕尾\n価格：30億円（電気の権利付き）\n概要：山林140筆一括・土地約348,684坪（約115ha）・所有権・太陽光発電本申請済み",
+    "gmail_message_id": "1a2baae290e159f3",
+    "gmail_thread_id": null,
+    "received_at": "2026-12-28T23:30:00",
+    "created_at": "2026-12-28T23:04:58.765443"
   }
 ]
